@@ -1,0 +1,624 @@
+{
+  "generated_at": "2026-12-30T08:34:34.666400+00:00",
+  "model": "qwen2.5:3b",
+  "ollama_version": "0.20.7",
+  "mcp_sdk_version": "2.4.1",
+  "transport": "STDIO",
+  "questions": [
+    {
+      "question_id": 1,
+      "question": "How many calls reached each stage in campaign_alpha during December 2026? Include the drop-offs between stages.",
+      "tools_called": [
+        "get_funnel"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "get_funnel",
+          "arguments": {
+            "campaign": "campaign_alpha",
+            "start_date": "2026-12-01",
+            "end_date": "2026-12-31"
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "campaign": "campaign_alpha",
+            "date_range": {
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-31",
+              "timezone": "UTC",
+              "end_date_inclusive": true
+            },
+            "total_calls": 180,
+            "stage_counts": [
+              {
+                "stage": "call_answered",
+                "calls_reached": 174
+              },
+              {
+                "stage": "greeting_played",
+                "calls_reached": 140
+              },
+              {
+                "stage": "intent_captured",
+                "calls_reached": 90
+              },
+              {
+                "stage": "payment_promise",
+                "calls_reached": 50
+              },
+              {
+                "stage": "transferred",
+                "calls_reached": 19
+              }
+            ],
+            "dropoffs": [
+              {
+                "from_stage": "all_calls",
+                "to_stage": "call_answered",
+                "calls_dropped": 6
+              },
+              {
+                "from_stage": "call_answered",
+                "to_stage": "greeting_played",
+                "calls_dropped": 34
+              },
+              {
+                "from_stage": "greeting_played",
+                "to_stage": "intent_captured",
+                "calls_dropped": 50
+              },
+              {
+                "from_stage": "intent_captured",
+                "to_stage": "payment_promise",
+                "calls_dropped": 40
+              },
+              {
+                "from_stage": "payment_promise",
+                "to_stage": "transferred",
+                "calls_dropped": 31
+              }
+            ],
+            "no_events": 6,
+            "maximum_result_rows": 100,
+            "returned_result_rows": 10
+          },
+          "result_text": "{\"campaign\": \"campaign_alpha\", \"date_range\": {\"start_date\": \"2026-12-01\", \"end_date\": \"2026-12-31\", \"timezone\": \"UTC\", \"end_date_inclusive\": true}, \"total_calls\": 180, \"stage_counts\": [{\"stage\": \"call_answered\", \"calls_reached\": 174}, {\"stage\": \"greeting_played\", \"calls_reached\": 140}, {\"stage\": \"intent_captured\", \"calls_reached\": 90}, {\"stage\": \"payment_promise\", \"calls_reached\": 50}, {\"stage\": \"transferred\", \"calls_reached\": 19}], \"dropoffs\": [{\"from_stage\": \"all_calls\", \"to_stage\": \"call_answered\", \"calls_dropped\": 6}, {\"from_stage\": \"call_answered\", \"to_stage\": \"greeting_played\", \"calls_dropped\": 34}, {\"from_stage\": \"greeting_played\", \"to_stage\": \"intent_captured\", \"calls_dropped\": 50}, {\"from_stage\": \"intent_captured\", \"to_stage\": \"payment_promise\", \"calls_dropped\": 40}, {\"from_stage\": \"payment_promise\", \"to_stage\": \"transferred\", \"calls_dropped\": 31}], \"no_events\": 6, \"maximum_result_rows\": 100, \"returned_result_rows\": 10}"
+        }
+      ],
+      "assistant_answer": "In campaign_alpha during December 2026:\n\n- **Call Answered**: 174 calls reached this stage.\n- **Greeting Played**: 140 calls reached this stage.\n- **Intent Captured**: 90 calls reached this stage.\n- **Payment Promise**: 50 calls reached this stage.\n- **Transferred**: 19 calls reached this stage.\n\n**Drop-offs between stages are as follows:**\n- From all_calls to call_answered: 6 calls dropped off.\n- From call_answered to greeting_played: 34 calls dropped off.\n- From greeting_played to intent_captured: 50 calls dropped off.\n- From intent_captured to payment_promise: 40 calls dropped off.\n- From payment_promise to transferred: 31 calls dropped off.\n\nThere were 6 calls with no recorded events.",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 2,
+      "question": "Show the funnel performance for campaign_beta during December 2026, including the number of calls reaching each stage and the drop-offs.",
+      "tools_called": [
+        "get_funnel"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "get_funnel",
+          "arguments": {
+            "end_date": "2026-12-31",
+            "campaign": "campaign_beta",
+            "start_date": "2026-12-01"
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "campaign": "campaign_beta",
+            "date_range": {
+              "start_date": "2026-12-01",
+              "end_date": "2026-12-31",
+              "timezone": "UTC",
+              "end_date_inclusive": true
+            },
+            "total_calls": 180,
+            "stage_counts": [
+              {
+                "stage": "call_answered",
+                "calls_reached": 174
+              },
+              {
+                "stage": "greeting_played",
+                "calls_reached": 134
+              },
+              {
+                "stage": "intent_captured",
+                "calls_reached": 90
+              },
+              {
+                "stage": "payment_promise",
+                "calls_reached": 46
+              },
+              {
+                "stage": "transferred",
+                "calls_reached": 17
+              }
+            ],
+            "dropoffs": [
+              {
+                "from_stage": "all_calls",
+                "to_stage": "call_answered",
+                "calls_dropped": 6
+              },
+              {
+                "from_stage": "call_answered",
+                "to_stage": "greeting_played",
+                "calls_dropped": 40
+              },
+              {
+                "from_stage": "greeting_played",
+                "to_stage": "intent_captured",
+                "calls_dropped": 44
+              },
+              {
+                "from_stage": "intent_captured",
+                "to_stage": "payment_promise",
+                "calls_dropped": 44
+              },
+              {
+                "from_stage": "payment_promise",
+                "to_stage": "transferred",
+                "calls_dropped": 29
+              }
+            ],
+            "no_events": 6,
+            "maximum_result_rows": 100,
+            "returned_result_rows": 10
+          },
+          "result_text": "{\"campaign\": \"campaign_beta\", \"date_range\": {\"start_date\": \"2026-12-01\", \"end_date\": \"2026-12-31\", \"timezone\": \"UTC\", \"end_date_inclusive\": true}, \"total_calls\": 180, \"stage_counts\": [{\"stage\": \"call_answered\", \"calls_reached\": 174}, {\"stage\": \"greeting_played\", \"calls_reached\": 134}, {\"stage\": \"intent_captured\", \"calls_reached\": 90}, {\"stage\": \"payment_promise\", \"calls_reached\": 46}, {\"stage\": \"transferred\", \"calls_reached\": 17}], \"dropoffs\": [{\"from_stage\": \"all_calls\", \"to_stage\": \"call_answered\", \"calls_dropped\": 6}, {\"from_stage\": \"call_answered\", \"to_stage\": \"greeting_played\", \"calls_dropped\": 40}, {\"from_stage\": \"greeting_played\", \"to_stage\": \"intent_captured\", \"calls_dropped\": 44}, {\"from_stage\": \"intent_captured\", \"to_stage\": \"payment_promise\", \"calls_dropped\": 44}, {\"from_stage\": \"payment_promise\", \"to_stage\": \"transferred\", \"calls_dropped\": 29}], \"no_events\": 6, \"maximum_result_rows\": 100, \"returned_result_rows\": 10}"
+        }
+      ],
+      "assistant_answer": "For campaign_beta during December 2026 (from 2026-12-01 to 2026-12-31 UTC):\n\n- **Total Calls**: 180\n- **Calls Reaching Each Stage**:\n  - Call Answered: 174 calls\n  - Greeting Played: 134 calls\n  - Intent Captured: 90 calls\n  - Payment Promise: 46 calls\n  - Transferred: 17 calls\n\n- **Drop-offs Across Stages**:\n  - From All Calls to Call Answered: 6 calls dropped\n  - From Call Answered to Greeting Played: 40 calls dropped\n  - From Greeting Played to Intent Captured: 44 calls dropped\n  - From Intent Captured to Payment Promise: 44 calls dropped\n  - From Payment Promise to Transferred: 29 calls dropped\n\n- **No Events Recorded**: 6 calls had no recorded events.",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 3,
+      "question": "Show the complete event timeline for CALL-0013, including the time gap between consecutive events.",
+      "tools_called": [
+        "get_call_timeline"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "get_call_timeline",
+          "arguments": {
+            "call_id": "CALL-0013"
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "call_id": "CALL-0013",
+            "campaign": "campaign_alpha",
+            "started_at": "2026-12-22T14:50:04Z",
+            "duration_seconds": 121,
+            "event_count": 5,
+            "events": [
+              {
+                "event_id": 1068,
+                "event_type": "call_answered",
+                "occurred_at": "2026-12-22T14:50:06Z",
+                "gap_seconds": null
+              },
+              {
+                "event_id": 173,
+                "event_type": "greeting_played",
+                "occurred_at": "2026-12-22T14:50:17Z",
+                "gap_seconds": 11
+              },
+              {
+                "event_id": 210,
+                "event_type": "intent_captured",
+                "occurred_at": "2026-12-22T14:51:03Z",
+                "gap_seconds": 46
+              },
+              {
+                "event_id": 1135,
+                "event_type": "intent_captured",
+                "occurred_at": "2026-12-22T14:51:03Z",
+                "gap_seconds": 0
+              },
+              {
+                "event_id": 942,
+                "event_type": "hangup",
+                "occurred_at": "2026-12-22T14:51:13Z",
+                "gap_seconds": 10
+              }
+            ],
+            "maximum_result_rows": 100
+          },
+          "result_text": "{\"call_id\": \"CALL-0013\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-22T14:50:04Z\", \"duration_seconds\": 121, \"event_count\": 5, \"events\": [{\"event_id\": 1068, \"event_type\": \"call_answered\", \"occurred_at\": \"2026-12-22T14:50:06Z\", \"gap_seconds\": null}, {\"event_id\": 173, \"event_type\": \"greeting_played\", \"occurred_at\": \"2026-12-22T14:50:17Z\", \"gap_seconds\": 11}, {\"event_id\": 210, \"event_type\": \"intent_captured\", \"occurred_at\": \"2026-12-22T14:51:03Z\", \"gap_seconds\": 46}, {\"event_id\": 1135, \"event_type\": \"intent_captured\", \"occurred_at\": \"2026-12-22T14:51:03Z\", \"gap_seconds\": 0}, {\"event_id\": 942, \"event_type\": \"hangup\", \"occurred_at\": \"2026-12-22T14:51:13Z\", \"gap_seconds\": 10}], \"maximum_result_rows\": 100}"
+        }
+      ],
+      "assistant_answer": "Here is the complete event timeline for CALL-0013, including the time gap between consecutive events:\n\n- **Event Type:** call_answered  \n  - Occurred At: 2026-12-22T14:50:06Z  \n  - Gap Seconds: None (first event)\n\n- **Event Type:** greeting_played  \n  - Occurred At: 2026-12-22T14:50:17Z  \n  - Gap Seconds: 11\n\n- **Event Type:** intent_captured  \n  - Occurred At: 2026-12-22T14:51:03Z  \n  - Gap Seconds: 46\n\n- **Event Type:** intent_captured (Duplicate)  \n  - Occurred At: 2026-12-22T14:51:03Z  \n  - Gap Seconds: 0\n\n- **Event Type:** hangup  \n  - Occurred At: 2026-12-22T14:51:13Z  \n  - Gap Seconds: 10\n\nThe time gaps between consecutive events are as follows:\n- From call_answered to greeting_played is 11 seconds.\n- From greeting_played to intent_captured is 46 seconds.\n- There was no gap after the first intent_captured event since it occurred at the same time as another one.\n- The final gap from intent_captured to hangup is 10 seconds.",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 4,
+      "question": "Did CALL-0001 generate any events? Check its call history.",
+      "tools_called": [
+        "get_call_timeline"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "get_call_timeline",
+          "arguments": {
+            "call_id": "CALL-0001"
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "call_id": "CALL-0001",
+            "campaign": "campaign_alpha",
+            "started_at": "2026-12-11T22:53:30Z",
+            "duration_seconds": 412,
+            "event_count": 0,
+            "events": [],
+            "maximum_result_rows": 100
+          },
+          "result_text": "{\"call_id\": \"CALL-0001\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-11T22:53:30Z\", \"duration_seconds\": 412, \"event_count\": 0, \"events\": [], \"maximum_result_rows\": 100}"
+        }
+      ],
+      "assistant_answer": "Call CALL-0001 did not generate any events during its duration of 412 seconds. Here are all the recorded events for this call:\n\nNo Events",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 5,
+      "question": "Where do most callers drop off in campaign_alpha? Rank all ending categories from highest to lowest.",
+      "tools_called": [
+        "top_dropoffs"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "top_dropoffs",
+          "arguments": {
+            "campaign": "campaign_alpha",
+            "limit": 10
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "campaign": "campaign_alpha",
+            "dropoffs": [
+              {
+                "last_stage": "greeting_played",
+                "calls_ended": 50
+              },
+              {
+                "last_stage": "intent_captured",
+                "calls_ended": 40
+              },
+              {
+                "last_stage": "call_answered",
+                "calls_ended": 34
+              },
+              {
+                "last_stage": "payment_promise",
+                "calls_ended": 31
+              },
+              {
+                "last_stage": "transferred",
+                "calls_ended": 19
+              },
+              {
+                "last_stage": "no_events",
+                "calls_ended": 6
+              }
+            ],
+            "requested_limit": 10,
+            "maximum_result_rows": 100,
+            "returned_result_rows": 6
+          },
+          "result_text": "{\"campaign\": \"campaign_alpha\", \"dropoffs\": [{\"last_stage\": \"greeting_played\", \"calls_ended\": 50}, {\"last_stage\": \"intent_captured\", \"calls_ended\": 40}, {\"last_stage\": \"call_answered\", \"calls_ended\": 34}, {\"last_stage\": \"payment_promise\", \"calls_ended\": 31}, {\"last_stage\": \"transferred\", \"calls_ended\": 19}, {\"last_stage\": \"no_events\", \"calls_ended\": 6}], \"requested_limit\": 10, \"maximum_result_rows\": 100, \"returned_result_rows\": 6}"
+        }
+      ],
+      "assistant_answer": "In campaign_alpha, the stages where callers most frequently drop off are ranked as follows from highest to lowest:\n\n1. **greeting_played**: 50 calls ended here.\n2. **intent_captured**: 40 calls ended here.\n3. **call_answered**: 34 calls ended here.\n4. **payment_promise**: 31 calls ended here.\n5. **transferred**: 19 calls ended here.\n\nThere were no calls that did not end at any stage, indicated by the \"no_events\" category with 6 calls ending there.",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 6,
+      "question": "What are the three most common ending stages in campaign_beta? Rank them by the number of calls.",
+      "tools_called": [
+        "top_dropoffs"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "top_dropoffs",
+          "arguments": {
+            "campaign": "campaign_beta",
+            "limit": 3
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "campaign": "campaign_beta",
+            "dropoffs": [
+              {
+                "last_stage": "greeting_played",
+                "calls_ended": 44
+              },
+              {
+                "last_stage": "intent_captured",
+                "calls_ended": 44
+              },
+              {
+                "last_stage": "call_answered",
+                "calls_ended": 40
+              }
+            ],
+            "requested_limit": 3,
+            "maximum_result_rows": 100,
+            "returned_result_rows": 3
+          },
+          "result_text": "{\"campaign\": \"campaign_beta\", \"dropoffs\": [{\"last_stage\": \"greeting_played\", \"calls_ended\": 44}, {\"last_stage\": \"intent_captured\", \"calls_ended\": 44}, {\"last_stage\": \"call_answered\", \"calls_ended\": 40}], \"requested_limit\": 3, \"maximum_result_rows\": 100, \"returned_result_rows\": 3}"
+        }
+      ],
+      "assistant_answer": "In campaign_beta, the three most common ending stages are:\n- Greeting Played: 44 calls ended here.\n- Intent Captured: 44 calls ended here.\n- Call Answered: 40 calls ended here.",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 7,
+      "question": "Find the five longest calls that reached intent_captured and lasted at least 200 seconds. Include their call IDs and durations.",
+      "tools_called": [
+        "search_calls"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "search_calls",
+          "arguments": {
+            "stage": "intent_captured",
+            "min_duration_seconds": 200,
+            "limit": 5
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "stage": "intent_captured",
+            "min_duration_seconds": 200,
+            "matches": [
+              {
+                "call_id": "CALL-0117",
+                "campaign": "campaign_alpha",
+                "started_at": "2026-12-13T19:17:46Z",
+                "duration_seconds": 599,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0360",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-05T04:18:45Z",
+                "duration_seconds": 597,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0029",
+                "campaign": "campaign_alpha",
+                "started_at": "2026-12-03T09:13:38Z",
+                "duration_seconds": 595,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0256",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-27T12:41:59Z",
+                "duration_seconds": 595,
+                "agent_note": "Caller confirmed that the explanation was clear."
+              },
+              {
+                "call_id": "CALL-0092",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-15T20:29:01Z",
+                "duration_seconds": 591,
+                "agent_note": "Caller completed the conversation without further questions."
+              }
+            ],
+            "requested_limit": 5,
+            "maximum_result_rows": 100,
+            "returned_result_rows": 5
+          },
+          "result_text": "{\"stage\": \"intent_captured\", \"min_duration_seconds\": 200, \"matches\": [{\"call_id\": \"CALL-0117\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-13T19:17:46Z\", \"duration_seconds\": 599, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0360\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-05T04:18:45Z\", \"duration_seconds\": 597, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0029\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-03T09:13:38Z\", \"duration_seconds\": 595, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0256\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-27T12:41:59Z\", \"duration_seconds\": 595, \"agent_note\": \"Caller confirmed that the explanation was clear.\"}, {\"call_id\": \"CALL-0092\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-15T20:29:01Z\", \"duration_seconds\": 591, \"agent_note\": \"Caller completed the conversation without further questions.\"}], \"requested_limit\": 5, \"maximum_result_rows\": 100, \"returned_result_rows\": 5}"
+        }
+      ],
+      "assistant_answer": "The five longest calls that reached the intent_captured stage and lasted at least 200 seconds are as follows:\n\n- **CALL-0117** in campaign_alpha with a duration of 599 seconds.\n- **CALL-0360** in campaign_beta with a duration of 597 seconds.\n- **CALL-0029** in campaign_alpha with a duration of 595 seconds.\n- **CALL-0256** in campaign_beta with a duration of 595 seconds.\n- **CALL-0092** in campaign_beta with a duration of 591 seconds.\n\nThese calls are sorted by their durations from longest to shortest.",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 8,
+      "question": "Find five calls that reached payment_promise and lasted at least 500 seconds. Show their call IDs and durations.",
+      "tools_called": [
+        "search_calls"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "search_calls",
+          "arguments": {
+            "limit": 5,
+            "stage": "payment_promise",
+            "min_duration_seconds": 500
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "stage": "payment_promise",
+            "min_duration_seconds": 500,
+            "matches": [
+              {
+                "call_id": "CALL-0117",
+                "campaign": "campaign_alpha",
+                "started_at": "2026-12-13T19:17:46Z",
+                "duration_seconds": 599,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0360",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-05T04:18:45Z",
+                "duration_seconds": 597,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0256",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-27T12:41:59Z",
+                "duration_seconds": 595,
+                "agent_note": "Caller confirmed that the explanation was clear."
+              },
+              {
+                "call_id": "CALL-0092",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-15T20:29:01Z",
+                "duration_seconds": 591,
+                "agent_note": "Caller completed the conversation without further questions."
+              },
+              {
+                "call_id": "CALL-0124",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-01T23:02:20Z",
+                "duration_seconds": 591,
+                "agent_note": "Caller asked for a callback after reviewing the details."
+              }
+            ],
+            "requested_limit": 5,
+            "maximum_result_rows": 100,
+            "returned_result_rows": 5
+          },
+          "result_text": "{\"stage\": \"payment_promise\", \"min_duration_seconds\": 500, \"matches\": [{\"call_id\": \"CALL-0117\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-13T19:17:46Z\", \"duration_seconds\": 599, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0360\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-05T04:18:45Z\", \"duration_seconds\": 597, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0256\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-27T12:41:59Z\", \"duration_seconds\": 595, \"agent_note\": \"Caller confirmed that the explanation was clear.\"}, {\"call_id\": \"CALL-0092\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-15T20:29:01Z\", \"duration_seconds\": 591, \"agent_note\": \"Caller completed the conversation without further questions.\"}, {\"call_id\": \"CALL-0124\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-01T23:02:20Z\", \"duration_seconds\": 591, \"agent_note\": \"Caller asked for a callback after reviewing the details.\"}], \"requested_limit\": 5, \"maximum_result_rows\": 100, \"returned_result_rows\": 5}"
+        }
+      ],
+      "assistant_answer": "Here are five calls that reached the payment_promise stage and lasted at least 500 seconds:\n\n- **CALL-0117** in campaign_alpha with a duration of 599 seconds.\n- **CALL-0360** in campaign_beta with a duration of 597 seconds.\n- **CALL-0256** in campaign_beta with a duration of 595 seconds.\n- **CALL-0092** in campaign_beta with a duration of 591 seconds.\n- **CALL-0124** in campaign_beta with a duration of 591 seconds.\n\nAll calls have been filtered based on the provided criteria.",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 9,
+      "question": "Find the five longest transferred calls lasting at least 400 seconds. Show their call IDs and durations.",
+      "tools_called": [
+        "search_calls"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "search_calls",
+          "arguments": {
+            "stage": "transferred",
+            "min_duration_seconds": 400,
+            "limit": 5
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "stage": "transferred",
+            "min_duration_seconds": 400,
+            "matches": [
+              {
+                "call_id": "CALL-0256",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-27T12:41:59Z",
+                "duration_seconds": 595,
+                "agent_note": "Caller confirmed that the explanation was clear."
+              },
+              {
+                "call_id": "CALL-0250",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-20T13:23:11Z",
+                "duration_seconds": 535,
+                "agent_note": "Caller needed additional time to make a decision."
+              },
+              {
+                "call_id": "CALL-0027",
+                "campaign": "campaign_alpha",
+                "started_at": "2026-12-24T16:40:06Z",
+                "duration_seconds": 511,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0349",
+                "campaign": "campaign_alpha",
+                "started_at": "2026-12-23T06:18:23Z",
+                "duration_seconds": 509,
+                "agent_note": "Caller needed additional time to make a decision."
+              },
+              {
+                "call_id": "CALL-0342",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-05T02:55:13Z",
+                "duration_seconds": 507,
+                "agent_note": "Caller completed the conversation without further questions."
+              }
+            ],
+            "requested_limit": 5,
+            "maximum_result_rows": 100,
+            "returned_result_rows": 5
+          },
+          "result_text": "{\"stage\": \"transferred\", \"min_duration_seconds\": 400, \"matches\": [{\"call_id\": \"CALL-0256\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-27T12:41:59Z\", \"duration_seconds\": 595, \"agent_note\": \"Caller confirmed that the explanation was clear.\"}, {\"call_id\": \"CALL-0250\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-20T13:23:11Z\", \"duration_seconds\": 535, \"agent_note\": \"Caller needed additional time to make a decision.\"}, {\"call_id\": \"CALL-0027\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-24T16:40:06Z\", \"duration_seconds\": 511, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0349\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-23T06:18:23Z\", \"duration_seconds\": 509, \"agent_note\": \"Caller needed additional time to make a decision.\"}, {\"call_id\": \"CALL-0342\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-05T02:55:13Z\", \"duration_seconds\": 507, \"agent_note\": \"Caller completed the conversation without further questions.\"}], \"requested_limit\": 5, \"maximum_result_rows\": 100, \"returned_result_rows\": 5}"
+        }
+      ],
+      "assistant_answer": "The five longest transferred calls lasting at least 400 seconds are as follows:\n\n- **CALL-0256** in campaign_beta with a duration of 595 seconds and no additional notes.\n- **CALL-0250** in campaign_beta with a duration of 535 seconds and no additional notes.\n- **CALL-0027** in campaign_alpha with a duration of 511 seconds and no additional notes.\n- **CALL-0349** in campaign_alpha with a duration of 509 seconds and no additional notes.\n- **CALL-0342** in campaign_beta with a duration of 507 seconds and no additional notes.\n\nThese calls are the longest transferred calls meeting your criteria.",
+      "model_rounds": 2
+    },
+    {
+      "question_id": 10,
+      "question": "Find the five longest calls that reached greeting_played. Show their call IDs and durations.",
+      "tools_called": [
+        "search_calls"
+      ],
+      "tool_attempts": [
+        {
+          "tool": "search_calls",
+          "arguments": {
+            "stage": "greeting_played",
+            "min_duration_seconds": 0,
+            "limit": 5
+          },
+          "outcome": "success",
+          "is_error": false,
+          "result": {
+            "stage": "greeting_played",
+            "min_duration_seconds": 0,
+            "matches": [
+              {
+                "call_id": "CALL-0117",
+                "campaign": "campaign_alpha",
+                "started_at": "2026-12-13T19:17:46Z",
+                "duration_seconds": 599,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0360",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-05T04:18:45Z",
+                "duration_seconds": 597,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0029",
+                "campaign": "campaign_alpha",
+                "started_at": "2026-12-03T09:13:38Z",
+                "duration_seconds": 595,
+                "agent_note": "Caller requested more information about the payment schedule."
+              },
+              {
+                "call_id": "CALL-0256",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-27T12:41:59Z",
+                "duration_seconds": 595,
+                "agent_note": "Caller confirmed that the explanation was clear."
+              },
+              {
+                "call_id": "CALL-0092",
+                "campaign": "campaign_beta",
+                "started_at": "2026-12-15T20:29:01Z",
+                "duration_seconds": 591,
+                "agent_note": "Caller completed the conversation without further questions."
+              }
+            ],
+            "requested_limit": 5,
+            "maximum_result_rows": 100,
+            "returned_result_rows": 5
+          },
+          "result_text": "{\"stage\": \"greeting_played\", \"min_duration_seconds\": 0, \"matches\": [{\"call_id\": \"CALL-0117\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-13T19:17:46Z\", \"duration_seconds\": 599, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0360\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-05T04:18:45Z\", \"duration_seconds\": 597, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0029\", \"campaign\": \"campaign_alpha\", \"started_at\": \"2026-12-03T09:13:38Z\", \"duration_seconds\": 595, \"agent_note\": \"Caller requested more information about the payment schedule.\"}, {\"call_id\": \"CALL-0256\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-27T12:41:59Z\", \"duration_seconds\": 595, \"agent_note\": \"Caller confirmed that the explanation was clear.\"}, {\"call_id\": \"CALL-0092\", \"campaign\": \"campaign_beta\", \"started_at\": \"2026-12-15T20:29:01Z\", \"duration_seconds\": 591, \"agent_note\": \"Caller completed the conversation without further questions.\"}], \"requested_limit\": 5, \"maximum_result_rows\": 100, \"returned_result_rows\": 5}"
+        }
+      ],
+      "assistant_answer": "The five longest calls that reached the stage of greeting_played are as follows:\n\n- **CALL-0117** in campaign_alpha with a duration of 599 seconds.\n- **CALL-0360** in campaign_beta with a duration of 597 seconds.\n- **CALL-0029** in campaign_alpha with a duration of 595 seconds.\n- **CALL-0256** in campaign_beta with a duration of 595 seconds.\n- **CALL-0092** in campaign_beta with a duration of 591 seconds.\n\nThese calls are ordered from longest to shortest.",
+      "model_rounds": 2
+    }
+  ]
+}
